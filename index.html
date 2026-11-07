@@ -19,7 +19,7 @@ description: "Explore AI engineering, AI security and cybersecurity with Victor 
     <div class="col-md-6">
         <div class="card border-0 mb-4 box-shadow">
 
-            <a href="{{ latest_post.url | relative_url }}">
+            <a href="{{ latest_post.url | relative_url }}" aria-label="{{ latest_post.title | escape }}">
 
                 {% if latest_post.image %}
                 {% capture latest_image_url %}{% if latest_post.image contains '://' %}{{ latest_post.image }}{% else %}{{ latest_post.image | relative_url }}{% endif %}{% endcapture %}
@@ -84,7 +84,7 @@ description: "Explore AI engineering, AI security and cybersecurity with Victor 
             {% if second_post.image %}
             <div class="col-md-4 d-none d-xl-block">
 
-                <a href="{{ second_post.url | relative_url }}">
+                <a href="{{ second_post.url | relative_url }}" aria-label="{{ second_post.title | escape }}">
 
                     <img
                         class="w-100"
@@ -149,7 +149,7 @@ description: "Explore AI engineering, AI security and cybersecurity with Victor 
             {% if third_post.image %}
             <div class="col-md-4 d-none d-xl-block">
 
-                <a href="{{ third_post.url | relative_url }}">
+                <a href="{{ third_post.url | relative_url }}" aria-label="{{ third_post.url | escape }}">
 
                     <img
                         class="w-100"
@@ -214,7 +214,7 @@ description: "Explore AI engineering, AI security and cybersecurity with Victor 
             {% if fourth_post.image %}
             <div class="col-md-4 d-none d-xl-block">
 
-                <a href="{{ fourth_post.url | relative_url }}">
+                <a href="{{ fourth_post.url | relative_url }}" aria-label="{{ fourth_post.url | escape }}">
 
                     <img
                         class="w-100"
